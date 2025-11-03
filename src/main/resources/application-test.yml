@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: stock-api
+  r2dbc:
+    url: r2dbc:postgresql://localhost:5434/stockdb
+    host: localhost
+    port: 5434
+    database: stockdb
+    username: user
+    password: password
+server:
+  port: 8082
